@@ -1,0 +1,151 @@
+/* === RESET DAN DASAR === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #bec9d8, #eef2ff);
+  color: #fdfdfd;
+  overflow-x: hidden;
+}
+
+.app-wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* === HEADER === */
+.header {
+  text-align: center;
+  padding: 2rem 1rem;
+  background: rgb(14, 52, 116);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.header h1 {
+  font-size: 2.5rem;
+  color: #d9d9e0;
+}
+
+.header p {
+  color: #e7e7e7;
+  margin-top: 0.5rem;
+}
+
+/* === GRID === */
+.profile-grid {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  padding: 3rem 5rem;
+  width: 100%;
+  height: auto;
+  justify-items: center;
+  align-items: start;
+}
+
+/* === PROFILE CARD === */
+.profile-card {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0, 71, 171, 0.15);
+  padding: 2rem 1.5rem;
+  width: 100%;
+  max-width: 320px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.profile-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0, 71, 171, 0.25);
+}
+
+.avatar {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #0047ab;
+  margin-bottom: 1rem;
+}
+
+.profile-card h2 {
+  font-size: 1.3rem;
+  color: #0047ab;
+  margin-bottom: 0.3rem;
+}
+
+.role {
+  color: #0b22f5;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.info {
+  text-align: left;
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.info p {
+  margin: 0.3rem 0;
+}
+
+/* === BUTTON === */
+.btn-container {
+  text-align: center;
+  margin: 2rem 0;
+}
+
+.refresh {
+  background: #0047ab;
+  color: white;
+  border: none;
+  padding: 0.9rem 1.8rem;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.refresh:hover {
+  background: #d2d4da;
+  color: #1e293b;
+  transform: scale(1.05);
+}
+
+/* === FOOTER === */
+.footer {
+  text-align: center;
+  background: #0047ab;
+  color: white;
+  padding: 1.5rem 0;
+  margin-top: auto;
+}
+
+/* === LOADING === */
+.loading {
+  text-align: center;
+  font-size: 1.5rem;
+  color: #0047ab;
+  padding: 4rem;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 768px) {
+  .profile-grid {
+    padding: 2rem;
+  }
+  .profile-card {
+    max-width: 90%;
+  }
+}
